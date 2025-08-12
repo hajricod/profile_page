@@ -1,0 +1,78 @@
+html, body {
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1, h2 {
+    color: #610ab7;
+}
+
+/* start header */
+
+header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #610ab7;
+}
+
+header nav ul li, a {
+    list-style-type: none;
+    color: #fff
+}
+
+header nav ul:first-child li:first-child {
+    font-size: 24px;
+    font-weight: bolder;
+}
+
+header nav ul:nth-child(2) li {
+    display: inline-block;
+    padding: 10px;
+    text-decoration: none;
+}
+
+header nav ul:nth-child(2) li a{
+    text-decoration: none;
+}
+
+/* end header */
+
+/* start body */
+
+section {
+    padding: 20px;
+}
+
+section.brief {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+section.brief div {
+    width: 50%;
+}
+
+section.brief div img{
+    display: flex;
+    justify-self: center;
+    width: 50%;
+}
+section.skills div.box-holder {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+}
+
+section.skills div.box {
+    text-align: center;
+    height: 200px;
+    width: 200px;
+    box-shadow: 1px 5px 20px #5f5d5d;
+    margin: 30px 40px;
+    border-radius: 10px;
+}
+
+/* end body */
